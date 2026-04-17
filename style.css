@@ -1,0 +1,247 @@
+/* Base Styles */
+:root {
+    --primary-color: #ff6600;
+    --dark-bg: #0a0a0a;
+    --text-light: #f4f4f4;
+    --accent-color: #cc5200;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #000000 0%, #3a1c00 50%, #000000 100%);
+    background-attachment: fixed;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Georgia', serif;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+/* Navigation */
+header {
+    background-color: rgba(0, 0, 0, 0.8);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--primary-color);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 1rem 0;
+}
+
+nav ul li {
+    margin: 0 1.5rem;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* Sections */
+.section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 2rem 2rem;
+}
+
+.content {
+    max-width: 900px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(255, 102, 0, 0.2);
+    border: 1px solid rgba(255, 102, 0, 0.1);
+}
+
+#home h1 {
+    font-size: 3.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+#home h2 {
+    font-size: 1.8rem;
+    color: #ccc;
+    margin-bottom: 1.5rem;
+}
+
+.lead {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+/* Text Blocks */
+.text-block {
+    text-align: left;
+    margin-top: 2rem;
+}
+
+.text-block p {
+    margin-bottom: 1.5rem;
+}
+
+.text-block h3 {
+    margin-top: 2rem;
+    color: #fff;
+}
+
+/* Grid Container */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: rgba(255, 102, 0, 0.05);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 102, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 102, 0, 0.1);
+}
+
+.card h3 {
+    color: #fff;
+    font-size: 1.3rem;
+}
+
+/* Book List */
+.book-list {
+    list-style: none;
+    text-align: left;
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.book-list li {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 1rem;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 0 5px 5px 0;
+}
+
+.book-list strong {
+    color: var(--primary-color);
+}
+
+/* Contact Info */
+.contact-info {
+    margin: 2rem 0;
+    font-size: 1.2rem;
+}
+
+.contact-info p {
+    margin: 0.5rem 0;
+}
+
+/* Links Section */
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.secondary-links {
+    margin-top: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: transparent;
+    color: var(--primary-color);
+    text-decoration: none;
+    border: 2px solid var(--primary-color);
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+    color: black;
+}
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: black;
+    margin-top: 2rem;
+}
+
+.primary-btn:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+.outline {
+    border-color: #666;
+    color: #ccc;
+}
+
+.outline:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    background-color: transparent;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.9);
+    border-top: 1px solid #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    #home h1 {
+        font-size: 2.5rem;
+    }
+    
+    .social-links {
+        flex-direction: column;
+    }
+}
